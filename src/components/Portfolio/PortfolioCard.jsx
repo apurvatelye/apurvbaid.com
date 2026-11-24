@@ -286,11 +286,13 @@ export default function PortfolioCard({ project }) {
     project.image || project.coverImage
   );
 
-  const title =
-    project.heading ||
-    project.title ||
-    project.name ||
-    "Untitled Project";
+  // const title =
+  //   project.heading ||
+  //   project.title ||
+  //   project.name ||
+  //   "Untitled Project";
+
+  const title = project.name || "Untitled Project";
 
   const location =
     project.location ||
