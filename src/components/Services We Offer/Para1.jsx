@@ -4,7 +4,7 @@ import ServicesSection from "./ServiceSection";
 const Para1 = () => {
   return (
     <>
-      <AboutParagraph
+      {/* <AboutParagraph
         heading="Designing Spaces That Feel As Good As They Look
 
 "
@@ -12,7 +12,7 @@ const Para1 = () => {
           { text: "At Atel'ye Apurv, every project begins with one simple belief " },
           
         ]}
-      />
+      /> */}
 
       <ServicesSection />
     </>
